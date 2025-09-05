@@ -3,7 +3,7 @@ export default function Home() {
     <main className="flex flex-col items-center justify-center min-h-screen bg-gray-50 p-8">
       <h1 className="text-5xl font-bold text-blue-600">こんにちは！</h1>
       <p className="mt-6 text-lg text-gray-700">
-        信宗大輝のホームページへようこそ 🚀
+        daikimmのホームページへようこそ 🚀
       </p>
       <p className="mt-2 text-gray-600">Next.js と Tailwind CSS で作りました！</p>
       
