@@ -13,11 +13,11 @@ export default function Contact() {
           <li>
             <span className="font-bold">電話：</span>
             <a href="tel:090-1234-5678" className="text-blue-600 hover:underline">
-              0120-114 5140
+              0120-114-5140
             </a>
           </li>
           <li>
-            <span className="font-bold">Discord：</span> YotaHasegawa#1234
+            <span className="font-bold">Discord：</span> Igarasi_souta#832
           </li>
         </ul>
       </div>
